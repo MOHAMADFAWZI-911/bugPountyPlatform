@@ -1,0 +1,13 @@
+{
+  "appTitle": "BugBounty MVP",
+  "login": "Login",
+  "register": "Register",
+  "logout": "Logout",
+  "programs": "Programs",
+  "createProgram": "Create Program",
+  "dashboard": "Dashboard",
+  "courses": "Learning Hub",
+  "uploadKYC": "Upload KYC",
+  "enable2FA": "Enable 2FA",
+  "submitReport": "Submit Report"
+}

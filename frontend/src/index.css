@@ -1,0 +1,6 @@
+body {
+  direction: ltr;
+}
+html[lang="ar"] body {
+  direction: rtl;
+}

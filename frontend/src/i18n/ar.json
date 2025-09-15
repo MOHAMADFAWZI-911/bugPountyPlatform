@@ -1,0 +1,13 @@
+{
+  "appTitle": "منصة بَغ باونتي (MVP)",
+  "login": "تسجيل الدخول",
+  "register": "التسجيل",
+  "logout": "تسجيل الخروج",
+  "programs": "البرامج",
+  "createProgram": "إنشاء برنامج",
+  "dashboard": "لوحة التحكم",
+  "courses": "مركز التعلم",
+  "uploadKYC": "رفع مستند الهوية",
+  "enable2FA": "تفعيل 2FA",
+  "submitReport": "إرسال تقرير"
+}
