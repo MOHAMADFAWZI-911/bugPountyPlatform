@@ -9,7 +9,7 @@ module.exports = {
     username: process.env.DB_USER || "bbuser",
     password: process.env.DB_PASS || "bbpass",
     database: process.env.DB_NAME || "bugbounty",
-    host: process.env.DB_HOST || "localhost",
+    host: process.env.DB_HOST || "postgres",
     dialect: "postgres",
     port: process.env.DB_PORT || 5432
   },
